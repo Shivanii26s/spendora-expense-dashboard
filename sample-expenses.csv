@@ -1,0 +1,4 @@
+id,amount,category,date,note
+demo-001,450,Food,2026-12-02,Lunch
+demo-002,120,Transport,2026-12-05,Metro
+demo-003,1800,Bills,2026-12-10,Electricity
